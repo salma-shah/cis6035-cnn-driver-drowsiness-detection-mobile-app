@@ -185,7 +185,7 @@ Following and integrating into the CI/CD pipeline ensures that only safely teste
 
 ## Version
 * Version: SleepyDriver v1.11.7
-* Last updated: 30th August 2025
+* Last updated: 30th August 2026
 
 ## Lessons Learned
 * One of the main lessons from developing and training a model was that accuracy alone is not a sufficient predictor of drowsiness alone. Metrics like Precision, F1-Score, and Recall are equally important, especially because missing a drowsy driver is more dangerous than a false alarm. This demonstrated how crucial it is for the model design itself to meet the application’s requirements. 
